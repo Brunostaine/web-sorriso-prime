@@ -18,7 +18,7 @@ export function VisitUs() {
           </ul>
           <address className="not-italic">
             {SITE.address}
-            {SITE.phone && <span className="block">Telefone {SITE.phone}</span>}
+            <span className="block">Telefone {SITE.phone}</span>
           </address>
           <WhatsappButton className="w-full bg-mint text-foreground hover:bg-mint/85 focus-visible:ring-mint md:w-auto" />
         </Reveal>

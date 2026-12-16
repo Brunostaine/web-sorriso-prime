@@ -1,5 +1,3 @@
-import { formatPhone } from "@/utils/format-phone";
-
 const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "";
 // A Vercel preenche VERCEL_PROJECT_PRODUCTION_URL sozinha no build.
 const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL;
@@ -15,7 +13,8 @@ export const SITE = {
   hours: ["Segunda a sexta, 8h às 19h", "Sábado, 8h às 12h"],
   address: "Brasília, DF",
   whatsappNumber,
-  phone: formatPhone(whatsappNumber),
+  // Telefone só de exemplo na tela. O número real fica apenas no link do WhatsApp.
+  phone: "(00) 0000-0000",
   registration: "Sorriso Prime Odontologia. CRO-DF 00000.",
   technicalLead: "Responsável técnica: Dra. Ana Ribeiro, cirurgiã-dentista, CRO-DF 00000.",
   disclaimer: "Projeto de portfólio da Staine Soluções, sem atendimento real. Fotos: Pexels.",

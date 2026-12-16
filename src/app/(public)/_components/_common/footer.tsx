@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { SITE } from "@/config/site";
 
 export function Footer() {
@@ -7,6 +9,9 @@ export function Footer() {
         <p className="font-semibold">{SITE.registration}</p>
         <p className="text-muted-foreground">{SITE.technicalLead}</p>
         <p className="text-muted-foreground">{SITE.disclaimer}</p>
+        <Link href="/politica-de-privacidade" className="inline-block py-2 underline underline-offset-4">
+          Política de privacidade
+        </Link>
       </div>
     </footer>
   );

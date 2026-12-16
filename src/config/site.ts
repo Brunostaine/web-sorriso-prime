@@ -1,9 +1,14 @@
 import { formatPhone } from "@/utils/format-phone";
 
 const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "";
+// A Vercel preenche VERCEL_PROJECT_PRODUCTION_URL sozinha no build.
+const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
 export const SITE = {
   name: "Sorriso Prime",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? (vercelUrl ? `https://${vercelUrl}` : "http://localhost:3000"),
+  // A clínica é fictícia: fora do Google, para ninguém achar que ela existe.
+  allowIndexing: false,
   title: "Sorriso Prime | Clínica odontológica",
   description:
     "Conheça os cuidados, o passo a passo da primeira consulta e agende pelo WhatsApp.",

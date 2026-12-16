@@ -18,6 +18,9 @@ export function MobileMenu() {
   const targetRef = useRef<string | null>(null);
 
   function handleLinkClick(event: React.MouseEvent, id: string) {
+    // Fora da página inicial a seção não existe aqui: o link navega normalmente.
+    if (!document.getElementById(id)) return setIsOpen(false);
+
     event.preventDefault();
     targetRef.current = id;
     setIsOpen(false);
@@ -64,7 +67,7 @@ export function MobileMenu() {
             {NAV_LINKS.map((link) => (
               <li key={link.id}>
                 <a
-                  href={`#${link.id}`}
+                  href={`/#${link.id}`}
                   onClick={(event) => handleLinkClick(event, link.id)}
                   className="block py-4 text-base font-medium"
                 >

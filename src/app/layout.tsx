@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Manrope, Newsreader } from "next/font/google";
 
 import { SITE } from "@/config/site";
@@ -17,8 +17,17 @@ const newsreader = Newsreader({
 });
 
 export const metadata: Metadata = {
-  title: SITE.title,
+  metadataBase: new URL(SITE.url),
+  title: { default: SITE.title, template: `%s | ${SITE.name}` },
   description: SITE.description,
+  applicationName: SITE.name,
+  openGraph: { type: "website", locale: "pt_BR", siteName: SITE.name },
+  twitter: { card: "summary_large_image" },
+  robots: { index: SITE.allowIndexing, follow: SITE.allowIndexing },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#f6f8f7",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

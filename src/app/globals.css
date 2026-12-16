@@ -83,3 +83,7 @@
     scroll-behavior: smooth;
   }
 }
+
+@utility section-space {
+  @apply py-16 md:py-22 xl:py-30;
+}

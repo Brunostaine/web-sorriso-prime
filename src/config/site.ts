@@ -13,7 +13,7 @@ export const SITE = {
   phone: formatPhone(whatsappNumber),
   registration: "Sorriso Prime Odontologia. CRO-DF 00000.",
   technicalLead: "Responsável técnica: Dra. Ana Ribeiro, cirurgiã-dentista, CRO-DF 00000.",
-  disclaimer: "Projeto de portfólio da Staine Soluções, sem atendimento real.",
+  disclaimer: "Projeto de portfólio da Staine Soluções, sem atendimento real. Fotos: Pexels.",
   whatsappLabel: "Agendar pelo WhatsApp",
   whatsappMessage: "Olá! Quero agendar uma consulta.",
 } as const;

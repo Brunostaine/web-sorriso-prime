@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sorriso Prime
 
-## Getting Started
+Landing page para uma clínica odontológica. **Projeto de portfólio da [Staine Soluções](https://github.com/Brunostaine): a clínica é fictícia e não há atendimento real.**
 
-First, run the development server:
+**No ar:** https://web-sorriso-prime.vercel.app · [English](#english)
+
+![Abertura da página, com o título "Odontologia com tempo para ouvir você" e a foto de uma dentista](.github/preview.png)
+
+## O que a página faz
+
+- **Arcada interativa:** a pessoa escolhe uma região e o botão abre o WhatsApp com a mensagem já citando o assunto.
+- **Linha do sorriso:** uma curva desenhada conforme a rolagem, com entradas suaves nas seções.
+- **Acessibilidade:** funciona por teclado e respeita a opção de movimento reduzido.
+- **Regras do setor:** textos escritos considerando as regras de publicidade do Conselho Federal de Odontologia.
+- **Pronta para publicar:** prévia de link, sitemap, política de privacidade e cabeçalhos de segurança.
+
+A página está fora dos buscadores de propósito, por ser uma clínica fictícia.
+
+## Medições
+
+Lighthouse no site publicado, em 16/12/2026. O resultado varia de uma medição para outra.
+
+| | Celular | Computador |
+|---|---|---|
+| Desempenho | 87 a 95 | 100 |
+| Acessibilidade | 100 | 100 |
+| Boas práticas | 100 | 100 |
+
+## Tecnologias
+
+Next.js, React, TypeScript, Tailwind CSS, shadcn/ui e Motion, hospedado na Vercel.
+
+## Como rodar
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Para os botões abrirem a conversa com um número, crie o arquivo `.env.local`:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+NEXT_PUBLIC_WHATSAPP_NUMBER=55DDDNUMERO
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Créditos
 
-## Learn More
+Fotos: [Pexels](https://www.pexels.com). Fontes: Newsreader e Manrope (SIL Open Font License).
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## English
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Landing page for a dental clinic. **A portfolio project by Staine Soluções: the clinic is fictional and no real care is provided.** The page is written in Brazilian Portuguese.
 
-## Deploy on Vercel
+**Live:** https://web-sorriso-prime.vercel.app
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Interactive dental arch:** pick a region and the button opens WhatsApp with a message about that topic.
+- **Smile line:** a curve drawn on scroll, with gentle section reveals.
+- **Accessibility:** keyboard friendly and respects reduced motion.
+- **Industry rules:** copy written with the Brazilian Federal Council of Dentistry advertising rules in mind.
+- **Ready to publish:** link preview, sitemap, privacy policy and security headers.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The page is intentionally hidden from search engines because the clinic is fictional.
+
+Built with Next.js, React, TypeScript, Tailwind CSS, shadcn/ui and Motion, hosted on Vercel. To run it, use `npm install` and `npm run dev`; set `NEXT_PUBLIC_WHATSAPP_NUMBER` in `.env.local` to choose the WhatsApp number.

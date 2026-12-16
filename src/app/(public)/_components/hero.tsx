@@ -9,7 +9,7 @@ export function Hero() {
       id="inicio"
       className="container-page grid items-center gap-10 py-6 md:grid-cols-[1fr_17.5rem] md:gap-8 md:py-12 lg:grid-cols-[1fr_22.5rem] xl:grid-cols-[1fr_28.75rem] xl:gap-20"
     >
-      <div className="space-y-5 md:space-y-7">
+      <div className="space-y-5 motion-safe:animate-rise md:space-y-7">
         <p className="text-sm font-semibold text-primary">Clínica odontológica</p>
         <h1 className="font-heading text-[2.875rem] leading-[1.04] tracking-tight md:text-[3.5rem] lg:text-[4.125rem] xl:text-[5.5rem]">
           Odontologia com tempo para <em className="text-primary">ouvir você.</em>
@@ -38,6 +38,7 @@ export function Hero() {
         alt="Dentista explicando um tratamento com um modelo de dentes, no consultório."
         sizes="(min-width: 1280px) 460px, (min-width: 1024px) 360px, (min-width: 768px) 280px, 100vw"
         preload
+        reveal
         className="h-105 rounded-t-full md:h-115 xl:h-160"
       />
     </section>

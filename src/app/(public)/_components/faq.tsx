@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/shared/reveal";
 import { SectionTitle } from "@/components/shared/section-title";
 import {
   Accordion,
@@ -38,19 +39,23 @@ export function Faq() {
       id="duvidas"
       className="container-page section-space grid gap-7 xl:grid-cols-[22.5rem_1fr] xl:gap-24"
     >
-      <SectionTitle>Dúvidas comuns</SectionTitle>
-      <Accordion type="single" collapsible defaultValue={QUESTIONS[0].question} className="border-y">
-        {QUESTIONS.map((item) => (
-          <AccordionItem key={item.question} value={item.question}>
-            <AccordionTrigger className="items-center py-5 text-[1.0625rem] font-semibold hover:no-underline">
-              {item.question}
-            </AccordionTrigger>
-            <AccordionContent className="pb-5 text-base text-muted-foreground">
-              {item.answer}
-            </AccordionContent>
-          </AccordionItem>
-        ))}
-      </Accordion>
+      <Reveal>
+        <SectionTitle>Dúvidas comuns</SectionTitle>
+      </Reveal>
+      <Reveal>
+        <Accordion type="single" collapsible defaultValue={QUESTIONS[0].question} className="border-y">
+          {QUESTIONS.map((item) => (
+            <AccordionItem key={item.question} value={item.question}>
+              <AccordionTrigger className="items-center py-5 text-[1.0625rem] font-semibold hover:no-underline">
+                {item.question}
+              </AccordionTrigger>
+              <AccordionContent className="pb-5 text-base text-muted-foreground">
+                {item.answer}
+              </AccordionContent>
+            </AccordionItem>
+          ))}
+        </Accordion>
+      </Reveal>
     </section>
   );
 }

@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/shared/reveal";
 import { SectionTitle } from "@/components/shared/section-title";
 import { TintedPhoto } from "@/components/shared/tinted-photo";
 
@@ -14,13 +15,15 @@ export function Clinic() {
       id="a-clinica"
       className="container-page section-space grid items-center gap-8 md:grid-cols-[20rem_1fr] xl:grid-cols-[40rem_1fr] xl:gap-24"
     >
-      <TintedPhoto
-        src="/images/sala.jpg"
-        alt="Sala de atendimento da clínica, iluminada e sem pacientes."
-        sizes="(min-width: 1280px) 640px, (min-width: 768px) 320px, 100vw"
-        className="h-75 md:h-130 xl:h-140"
-      />
-      <div className="space-y-5">
+      <Reveal>
+        <TintedPhoto
+          src="/images/sala.jpg"
+          alt="Sala de atendimento da clínica, iluminada e sem pacientes."
+          sizes="(min-width: 1280px) 640px, (min-width: 768px) 320px, 100vw"
+          className="h-75 md:h-130 xl:h-140"
+        />
+      </Reveal>
+      <Reveal className="space-y-5">
         <SectionTitle className="xl:text-[2.75rem] xl:leading-tight">
           Um consultório pensado para quem tem receio de dentista
         </SectionTitle>
@@ -31,7 +34,7 @@ export function Clinic() {
             </li>
           ))}
         </ul>
-      </div>
+      </Reveal>
     </section>
   );
 }
